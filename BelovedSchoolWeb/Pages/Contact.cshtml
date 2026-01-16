@@ -1,0 +1,28 @@
+﻿@page
+@model BelovedSchoolWeb.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<h1>Contact Us</h1>
+
+@if (Model.Sent)
+{
+    <p style="color:green;">Message sent successfully!</p>
+}
+else
+{
+    <form method="post">
+        <div>
+            <label>Name</label><br />
+            <input type="text" name="Name" required />
+        </div>
+
+        <div>
+            <label>Message</label><br />
+            <textarea name="Message" required></textarea>
+        </div>
+
+        <button type="submit">Send</button>
+    </form>
+}

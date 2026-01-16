@@ -1,0 +1,28 @@
+﻿@page
+@model BelovedSchoolWeb.Pages.StudentRegistrationModel
+@{
+    ViewData["Title"] = "Student Registration";
+}
+
+<h1>Student Registration</h1>
+
+@if (Model.Submitted)
+{
+    <p style="color:green;">Registration submitted successfully!</p>
+}
+else
+{
+    <form method="post">
+        <div>
+            <label>Student Name</label><br />
+            <input type="text" name="Name" required />
+        </div>
+
+        <div>
+            <label>Email</label><br />
+            <input type="email" name="Email" required />
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+}
